@@ -3,6 +3,7 @@ import requests
 
 from settings import *
 from utils import *
+import random
 
 app = Flask(__name__)
 
